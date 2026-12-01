@@ -3,6 +3,23 @@
   "note": "Crew applications from /careers.html. The status is what the applicant sees when they check their username.",
   "items": [
     {
+      "id": "APP-C7D00A",
+      "created": "2026-12-01T23:52:01.404Z",
+      "roblox": "SmithLikeWesson",
+      "discord": "theblinded",
+      "icName": "William Belmont",
+      "timezone": "EST (UTC-5)",
+      "role": "Security",
+      "gunLicense": "no",
+      "meleePass": "yes",
+      "why": "I'm suitable for this role because I'm physically capable (I'm a boxer), responsible, and professional. I understand what security requires of me like good communication, teamwork, awareness, and the ability to de-escalate a situation.",
+      "experience": "Club Monaco security",
+      "extra": "",
+      "note": "",
+      "status": "received",
+      "updated": "2026-12-01T23:52:01.406Z"
+    },
+    {
       "id": "APP-A3E380",
       "created": "2026-12-01T02:48:55.233Z",
       "roblox": "5ivexks",
