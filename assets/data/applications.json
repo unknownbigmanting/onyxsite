@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-13",
   "note": "Crew applications from /careers.html. The status is what the applicant sees when they check their username.",
   "items": [
     {
@@ -16,8 +16,8 @@
       "experience": "None",
       "extra": "",
       "note": "",
-      "status": "received",
-      "updated": "2026-12-10T19:10:29.147Z"
+      "status": "interview",
+      "updated": "2026-12-13T22:25:23.080Z"
     },
     {
       "id": "APP-B2B58E",
