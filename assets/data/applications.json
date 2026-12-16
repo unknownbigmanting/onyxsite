@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "note": "Crew applications from /careers.html. The status is what the applicant sees when they check their username.",
   "items": [
+    {
+      "id": "APP-C0F349",
+      "created": "2026-12-16T19:28:31.958Z",
+      "roblox": "Amadinho675",
+      "discord": "tyr3se04",
+      "icName": "Anthony Nakamura",
+      "timezone": "GMT (UTC+0)",
+      "role": "Security",
+      "gunLicense": "no",
+      "meleePass": "yes",
+      "why": "I'm very good at fighting, can put some guy on their ass if they start tryna mess around.",
+      "experience": "Worked 2 shifts as a volunteer",
+      "extra": "",
+      "note": "",
+      "status": "received",
+      "updated": "2026-12-16T19:28:31.961Z"
+    },
     {
       "id": "APP-C0229E",
       "created": "2026-12-13T23:05:26.663Z",
