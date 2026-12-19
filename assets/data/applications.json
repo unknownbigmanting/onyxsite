@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-19",
   "note": "Crew applications from /careers.html. The status is what the applicant sees when they check their username.",
   "items": [
+    {
+      "id": "APP-53A536",
+      "created": "2026-12-19T23:45:35.432Z",
+      "roblox": "jojomeeps .",
+      "discord": ".vinnylad",
+      "icName": "Patrick \"Paddy\" O'Brian",
+      "timezone": "GMT (UTC+0)",
+      "role": "Any role",
+      "gunLicense": "no",
+      "meleePass": "no",
+      "why": "im good with hospitality, i have previous experience + am a respectful hard worker.",
+      "experience": "",
+      "extra": "",
+      "note": "",
+      "status": "received",
+      "updated": "2026-12-19T23:45:35.432Z"
+    },
     {
       "id": "APP-C0F349",
       "created": "2026-12-16T19:28:31.958Z",
