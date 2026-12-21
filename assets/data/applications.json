@@ -1,7 +1,24 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-21",
   "note": "Crew applications from /careers.html. The status is what the applicant sees when they check their username.",
   "items": [
+    {
+      "id": "APP-D382E5",
+      "created": "2026-12-21T02:20:44.821Z",
+      "roblox": "NorthernDude087",
+      "discord": "coaxeager3_83191",
+      "icName": "Boris Fedorov",
+      "timezone": "EST (UTC-5)",
+      "role": "Security",
+      "gunLicense": "no",
+      "meleePass": "yes",
+      "why": "I believe I am a strong fit for this position because of my security experience. I was a Security Officer at Casinos and also have done part-time work as a bouncer at multiple nightclubs.",
+      "experience": "Casino Security \nBouncing\nHospital Security",
+      "extra": "You can reach me via Discord anytime1",
+      "note": "",
+      "status": "received",
+      "updated": "2026-12-21T02:20:44.823Z"
+    },
     {
       "id": "APP-53A536",
       "created": "2026-12-19T23:45:35.432Z",
